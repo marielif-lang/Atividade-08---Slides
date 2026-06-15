@@ -1,0 +1,11 @@
+<h1>{{ titulo }}</h1>
+<ul>
+{% for p in produtos %}
+  <li>
+    {{ p.nome }} - R$ {{ p.preco }}
+    {% if p.preco < 50 %}
+      <span>(PROMOÇÃO!)</span>
+    {% endif %}
+  </li>
+{% endfor %}
+</ul>

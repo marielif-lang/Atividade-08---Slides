@@ -1,0 +1,15 @@
+<h1>{{ titulo }}</h1>
+<p>{{ total }} produtos</p>
+
+<ul>
+ {% for p in produtos %}
+   <li>{{ p }}</li>
+ {% endfor %}
+</ul>
+
+{% if promocao %}
+ <div>🔥 Promoção ativa!</div>
+{% else %}
+ <div>Sem promoção</div>
+{% endif %}
+
